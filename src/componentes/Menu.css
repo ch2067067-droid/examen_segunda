@@ -1,0 +1,41 @@
+
+
+.navbar-menu {
+    background-color: #333; /* Fondo oscuro */
+    color: white;
+    display: flex; /* Para alinear el logo y la lista horizontalmente */
+    justify-content: space-between; /* Pone el logo a la izquierda y los enlaces a la derecha */
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.logo a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none; /* Quita las viñetas de la lista */
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    margin-left: 20px; /* Espacio entre cada enlace */
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 5px 10px;
+    /* Efecto hover */
+    transition: background-color 0.3s;
+}
+
+.nav-links a:hover {
+    background-color: #575757;
+    border-radius: 4px;
+}
